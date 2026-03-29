@@ -1,0 +1,54 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+<h1 id="title">Job Crises Survey</h1>
+<p id="description">A Job Crises Survey is a survey conducted to understand the problems people face related to unemployment andjob shortage in a society.</p>
+<form id="survey-form">
+  <label id="name-label">Name</label>
+  <input id="name" placeholder="enter your name" type="name" required>
+  <div>
+  <label id="email-label">Email</label>
+  <input id="email" placeholder="enter your email" type="email" required></div>
+  <div>
+    <label id="number-label">Enter your Age</label>
+    <input id="number" placeholder="enter your age"min="19" max="68" type="number" required>
+    </div>
+    <p>Current Job Status</p>
+    <select id="dropdown">
+      <option value="student">Student</option>
+      <option value="employed">Employed</option>
+      <option value="unemployed">Unemployed</option>
+
+      </select>
+    <div>
+      <label>What is the main reason for job crises?</label>
+      </div>
+      <div class="radio-group">
+        <label><input type="radio" name="reason" value="competition">High competion</label>
+          <label><input type="radio" name="reason" value="skills">Lack of skills</label>
+    
+            <label><input type="radio" name="reason" value="salary">Low salary</label></div>
+            <label>What challenges do you face while searching for jobs?(select all that apply)</label>
+            <div class="checkbox-group">
+              <label><input type="checkbox" value="experience">Lack of experience</label>
+              <label><input type="checkbox" value="vacancies">Few vacancies</label>
+              <label><input type="checkbox" value="connections">No connections/References</label>
+              </div>
+              <label for="comments">Any suggestions to reduce job crises?</label>
+              <textarea id="comments" rows="4" placeholder="write your suggestions here."></textarea>
+              <button id="submit" type="submit">Submit</button>
+
+
+   </form>
+  </body>
+</html>
+
+** end of index.html **
+
