@@ -1,0 +1,46 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Event Hub</title>
+</head>
+
+<body>
+<header>
+    <h1>Event Hub</h1>
+    <nav>
+        <ul>
+            <li><a href="#upcoming-events">Upcoming Events</a></li>
+            <li> <a href="#past-events">Past Events</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+        <section id="upcoming-events">
+<h2>Upcoming Events</h2>
+<article>
+    <h3>Cyber security seminar</h3>
+    <p>A cyber security seminar is an informative session that focuses on protecting computers, networks and data from cyber threats like hacking, phishing and malware.Date: 02/04/2025</p></article>
+    <article>
+        <h3>HTML seminar</h3>
+            <p>A html seminar is an informative session that focuses on html basics,its workshops and many other quizes and projects about it.Date: 12/04/2025</p> 
+        </article></section>
+    <section id="past-events">
+        <h2>Past Events</h2>
+        <article>
+            <h3>Web development seminar</h3>
+            <p>A web development seminar is an educational session that introduces participants to the process of creating and maintaining websites.Date: 12/08/2024
+                <img src="https://cdn.freecodecamp.org/curriculum/labs/past-event1.jpg" alt="web development jobs"></img></p></article> <article>
+            <h3>AI summit</h3>
+                <p>An AI summit gives people an overview about how AI can make your life easier but also can harm your productivity in many ways.Date: 15/08/2024 <img src="https://cdn.freecodecamp.org/curriculum/labs/past-event2.jpg" alt="AI summit crisis"></img></p> </article>
+        </section>
+        </main>
+</body>
+
+</html>
+
+** end of index.html **
+
